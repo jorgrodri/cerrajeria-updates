@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "Primera version con updater",
+  "pub_date": "2026-12-08T12:14:26.550Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTA3dm1qRnIzWUZMdjhETURGbm5GQ1JQK2xsVmtnQWNUOEl6YjNZS21ZcDJaaUV3T1ZvSENUek5SSnRsZGVQVkoxQnBnU1M4MjZwVGRGSHBPRk9BTTNKZWlLL0F1UkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMwOTk2CWZpbGU6Q2VycmFqZXLDrWEgTWVuZG96YV8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKdTV4b21SaWg5S2h4eXJDcFZOZDEwTWQ0MW14MmsydmhHenM0ZFNWL0tCQkE3UXA5UExyMU4yTU9Vc003dWJNR2ZBNDhwTWxMdGdoMlpuS3dBNmt6QWc9PQo=",
+      "url": "https://raw.githubusercontent.com/jorgrodri/cerrajeria-updates/main/windows/x64/cerrajeria_0.1.0_x64-setup.exe"
+    }
+  }
+}
