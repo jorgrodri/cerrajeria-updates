@@ -1,11 +1,11 @@
 {
-  "version": "0.1.7",
-  "notes": "Formulario de producto del escritorio igual a la web",
-  "pub_date": "2026-12-11T23:07:10.786Z",
+  "version": "0.1.8",
+  "notes": "Corrige acentos del panel y formulario de producto de la web",
+  "pub_date": "2026-12-11T23:10:39.086Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTA3dm1qRnIzWU5WclhxWmsvTlJUSkV6ekRXT0NpeHVuZXd3WFoyVmNOd0hSd3BOL0ZEWDJ0YU9tdFZScnBMZjR4Q1FXWkthWjhWMGJpU2RRZlUwZFV4Rk5JdTA3OEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDMwNDE1CWZpbGU6Q2VycmFqZXLDrWEgTWVuZG96YV8wLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjcKVW9EVTlYSHdLNmcvUEtraDNVSVVzdXl5eklvdVg0R20wV0Z2czJsNDdLNXhJN0RDWnM5ejc4Rm5CVW94bjJpYkx6amdBOFd4QVBsZkd4elYvTUwxRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/jorgrodri/cerrajeria-updates/main/windows/x64/cerrajeria_0.1.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTA3dm1qRnIzWUZkR2RXbGUydWVGUEhBV2dhdnFOTldlVXZNeUVLV2ZhbXZkWG9oaEZSKzRmaGZqaDQ3cWlMaU43cHlNelpldDZjcWd6aEZzZUduNFNYakRQQmREcUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDMwNjI2CWZpbGU6Q2VycmFqZXLDrWEgTWVuZG96YV8wLjEuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgKcHB2UUI2VkRHUVR4Q2swSldOSU13UGpqK2NtTkhtU01WN1lld3dpVjU4T2J5dTUxSkhtUmdtRGhYaGtGRTFiVXAvQ1lJRFV0alJtVTVHYzVUWE1WQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/jorgrodri/cerrajeria-updates/main/windows/x64/cerrajeria_0.1.8_x64-setup.exe"
     }
   }
 }
