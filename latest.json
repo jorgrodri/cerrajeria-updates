@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
-  "notes": "El aviso de version se va solo y muestra la version actual",
-  "pub_date": "2026-12-11T22:40:11.790Z",
+  "version": "0.1.6",
+  "notes": "Formulario de producto del escritorio igual a la web",
+  "pub_date": "2026-12-11T23:00:34.526Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTA3dm1qRnIzWU1namsvVVdiU2xNb2xFU2gxWS82SGlXd1B3elQwM1FYam5nMUVmSWpValFGYU9zdEhZY1ZNeDVmWVBzV3BrbjZqNUFxdm93OFppcU9GMzdPN1ErRGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI4Nzk0CWZpbGU6Q2VycmFqZXLDrWEgTWVuZG96YV8wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKS1dIUkpnYWJKUmFUbWh2QzYrUTZmT3N0aFU1RkNCaDExY08raENZQTVPZzAwM2d2YzU3OVpVTnhpUmlSd2FHbDNqck91WGs1dXZhU1piSW8vZnprQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/jorgrodri/cerrajeria-updates/main/windows/x64/cerrajeria_0.1.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTA3dm1qRnIzWU5kU1p5VWYvOUJtUlJxVTk2eDRVbHZjVm5IZUFXd3RoQWRpMDVabTR0Wm8zRVM0ejc0VERiZHhpR3VaZXpGd3FMSVlVRzRRYUR6TUhIL3RxRGR2QUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI5OTE1CWZpbGU6Q2VycmFqZXLDrWEgTWVuZG96YV8wLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYKYkRhNElpWEhYTFB5TWxMeGJmTVZsUWJEd0ZnL1pGY1A4dzNHWTh0NERVUGd0UmYwMGxJeTcra2RpOVNUSVZjQjltbUU1NFhEekZyMTZtQkxSV0FTRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/jorgrodri/cerrajeria-updates/main/windows/x64/cerrajeria_0.1.6_x64-setup.exe"
     }
   }
 }
