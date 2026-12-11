@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "notes": "El escritorio ahora usa el servicio Go (panel htmx + API), version 0.1.3",
-  "pub_date": "2026-12-11T21:03:15.288Z",
+  "version": "0.1.4",
+  "notes": "Ajustes del escritorio con el diseno del panel web",
+  "pub_date": "2026-12-11T22:37:50.398Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTA3dm1qRnIzWUx5NFkrVW9XMS9jK3VHN0FRaDlOS2pacUt6bkhsKzdoZUZRbStFK0pEcVdBWDFyaWZ3MHpRb0k4ek5VU3lQdGJsR0Q3Z3AreTVJNlNtQkpyelNKRmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDIyOTgyCWZpbGU6Q2VycmFqZXLDrWEgTWVuZG96YV8wLjEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjMKTWQ4eGZBd1Rhb2d5OGNiOG1oMW5GcTNXK3kxRlgvbU9QMlRqc2NlMWdyQ2lWSlVDc252L2w3eUxabGtUb1VFNVVIK1Fod21NS1RNOFNBOW1scXdaQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/jorgrodri/cerrajeria-updates/main/windows/x64/cerrajeria_0.1.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVTA3dm1qRnIzWUNEUHlvN29jZlM3Wm9JbjdhN0FFdUFPOHdiN2ZRZHd2RDBMYU03YXNWc2ZxWVNtU250Tld5eDB3NWxXQUdpTVoxZ3hBS216TmVLbzJ3eDdkdjlTaEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI4NjU3CWZpbGU6Q2VycmFqZXLDrWEgTWVuZG96YV8wLjEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQKNW44dzRnMmNUVXk4aHcxRm41RUFxWTEzQmRER29jLzRGRTNuYWFiWDZ1c0tBYVFmdG9pY0d6WExIYm1PczNvMWxvWktXNnlwR1VOVkVZdE5veUljREE9PQo=",
+      "url": "https://raw.githubusercontent.com/jorgrodri/cerrajeria-updates/main/windows/x64/cerrajeria_0.1.4_x64-setup.exe"
     }
   }
 }
